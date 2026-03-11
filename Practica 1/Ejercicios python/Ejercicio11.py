@@ -1,5 +1,5 @@
 # Implemente una función en Python que realice la unión de dos listas.
-# Tenga encuenta quenopuedehaberelementosrepetidos.
+# Tenga encuenta que no puede haber elementos repetidos.
 
 def union(lista1, lista2, lista3):
     if not isinstance(lista1, list) or not isinstance(lista2, list) or not isinstance(lista3, list):
