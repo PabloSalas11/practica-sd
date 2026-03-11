@@ -36,8 +36,11 @@ def iniciar_servidor(direccion, puerto):
                    print("El cliente canceló la transferencia.") 
                    conn.close() 
                    continue 
+               voltear_archivo(nombre_archivo).sendall(b"OK")
            else: 
                conn.sendall(b"OK") 
+               
+               
  
            # Recibir el archivo hasta que el  
            # cliente cierre la conexión 
@@ -50,5 +53,11 @@ def iniciar_servidor(direccion, puerto):
        finally: 
            conn.close() 
  
+def voltear_archivo(nombre_archivo): 
+   with open(nombre_archivo, 'rb') as archivo: 
+       contenido = archivo.read() 
+   with open(nombre_archivo, 'wb') as archivo: 
+       archivo.write(contenido[::-1])
+
 if __name__ == "__main__": 
    iniciar_servidor('localhost', 65432) 

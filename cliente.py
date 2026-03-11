@@ -37,4 +37,4 @@ def enviar_archivo(servidor, puerto, ruta_archivo):
        print(f"Error en el cliente: {e}") 
  
 if __name__ == "__main__": 
-   enviar_archivo('localhost', 65432, '/ruta/al/archivo.pdf')
+   enviar_archivo('localhost', 65432, 'C:\\Users\\pablo\\OneDrive\\Escritorio\\practica sd\\hello.txt')
