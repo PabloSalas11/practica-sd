@@ -32,7 +32,7 @@ def enviar_archivo(servidor, puerto, ruta_archivo):
        # Cerrar el socket completamente  
        # para que el servidor detecte fin de transmisión 
        cliente.close() 
- 
+       
    except Exception as e: 
        print(f"Error en el cliente: {e}") 
  
